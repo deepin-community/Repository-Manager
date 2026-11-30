@@ -2203,6 +2203,14 @@ repos:
     group: deepin-sysdev-team
     info: Go programming language
 
+  - repo: golang-1.26 #main
+    group: deepin-sysdev-team
+    info: Go programming language
+
+  - repo: golang-1.27 #main
+    group: deepin-sysdev-team
+    info: Go programming language
+
   - repo: golang-barcode #main
     group: deepin-sysdev-team
     info: Barcode creation lib for golang

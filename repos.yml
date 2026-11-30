@@ -2199,6 +2199,10 @@ repos:
     group: deepin-sysdev-team
     info: Go programming language compiler - metapackage
 
+  - repo: golang-1.24 #main
+    group: deepin-sysdev-team
+    info: Go programming language
+
   - repo: golang-1.25 #main
     group: deepin-sysdev-team
     info: Go programming language

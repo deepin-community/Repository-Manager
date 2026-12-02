@@ -1790,6 +1790,10 @@ repos:
     group: deepin-sysdev-team
     info: python3-defaults 3.11
 
+  - repo: frr
+    group: deepin-sysdev-team
+    info: FRRouting Internet routing protocol suite
+
   - repo: fscrypt
     group: deepin-sysdev-team
     info: Tool for managing Linux filesystem encryption

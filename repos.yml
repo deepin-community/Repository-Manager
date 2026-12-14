@@ -1408,7 +1408,7 @@ repos:
     group: deepin-sysdev-team
     info: Utility to monitor Linux input device events
 
-  - repo: exfatprogs
+  - repo: exfatprogs #main
     group: deepin-sysdev-team
     info:
       Tools to manage extended file allocation table filesystem. This package

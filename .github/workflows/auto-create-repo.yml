@@ -4,6 +4,12 @@ on:
     types: [opened, synchronize, closed]
     paths:
       - "repos.yml"
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "PR number to create repos for (manual re-run)"
+        required: false
+        type: string
 
 env:
   APP_ID: ${{ secrets.APP_ID }}
@@ -12,7 +18,7 @@ env:
 
 jobs:
   create_repo:
-    if: github.event.pull_request.merged
+    if: github.event.pull_request.merged || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v5
@@ -59,7 +65,7 @@ jobs:
         shell: python
         env:
           GITHUB_TOKEN: ${{ steps.get-token.outputs.app_token }}
-          CHANGE_ID: ${{ github.event.pull_request.number }}
+          CHANGE_ID: ${{ github.event.inputs.pr_number || github.event.pull_request.number }}
           ORG: ${{ github.repository_owner }}
         run: |
           import requests

@@ -10562,6 +10562,10 @@ repos:
     group: deepin-sysdev-team
     info: Rust crate for ANSI terminal color manipulation.
 
+  - repo: rust-aom-sys #main
+    group: deepin-sysdev-team
+    info: FFI bindings to aom
+
   - repo: rust-arbitrary
     group: deepin-sysdev-team
     info: The Arbitrary crate lets you construct arbitrary instances of a type.

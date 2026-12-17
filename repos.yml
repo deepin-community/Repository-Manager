@@ -7387,6 +7387,10 @@ repos:
     group: deepin-sysdev-team
     info: Lwt-friendly logging library
 
+  - repo: lxml-html-clean #main
+    group: deepin-sysdev-team
+    info: blocklist-based HTML cleaner
+
   - repo: lxqt-archiver #main
     group: deepin-sysdev-team
     info: Archiv Manager for LXQt

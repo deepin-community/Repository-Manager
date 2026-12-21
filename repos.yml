@@ -10606,6 +10606,10 @@ repos:
     group: deepin-sysdev-team
     info: Reading/writing numbers in big-endian and little-endian.
 
+  - repo: rust-cargo-c #main
+    group: deepin-sysdev-team
+    info: Cargo applet to build and install C-ABI compatible libraries
+
   - repo: rust-cdylib-link-lines #main
     group: deepin-sysdev-team
     info: Collection of link-lines useful to build correct cdylibs on targets

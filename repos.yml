@@ -10606,6 +10606,10 @@ repos:
     group: deepin-sysdev-team
     info: Reading/writing numbers in big-endian and little-endian.
 
+  - repo: rust-cargo #main
+    group: deepin-sysdev-team
+    info: Package manager for Rust - Rust source code
+
   - repo: rust-cargo-c #main
     group: deepin-sysdev-team
     info: Cargo applet to build and install C-ABI compatible libraries
@@ -10791,6 +10795,10 @@ repos:
   - repo: rust-libc
     group: deepin-sysdev-team
     info: This package contains the source for the Rust libc crate.
+
+  - repo: rust-libgit2-sys #main
+    group: deepin-sysdev-team
+    info: Native bindings to the libgit2 library - Rust source code
 
   - repo: rust-libm
     group: deepin-sysdev-team

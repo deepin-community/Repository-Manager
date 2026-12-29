@@ -5911,6 +5911,10 @@ repos:
     group: deepin-sysdev-team
     info: Audio Video Transport Protocol
 
+  - repo: libayatana-appindicator-glib #main
+    group: deepin-sysdev-team
+    info: Ayatana Application Indicators (Glib-2.0-only reimplementation)
+
   - repo: libbfio
     group: deepin-sysdev-team
     info: Library to provide basic input/output abstraction

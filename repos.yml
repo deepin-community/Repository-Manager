@@ -5072,6 +5072,10 @@ repos:
     group: deepin-sysdev-team
     info: A date and time library based on the C++11/14/17 <chrono> header
 
+  - repo: hperfboost
+    group: deepin-sysdev-team
+    info: Linux performance tuning tool for Hygon processors
+
   - repo: hplip-plugin #main
     group: deepin-sysdev-team
     info: HP Linux Printing and Imaging System (HPLIP) Plugin.
